@@ -1,0 +1,477 @@
+Milin, as a Technical Analyst with 7 years of software industry experience, you should understand more than just coding. You need to know how applications are designed, how different systems communicate, how data flows, how deployments work, and how to investigate technical problems.
+Considering your experience with .NET, Angular, SQL Server, APIs, recruitment applications, integrations, and Azure DevOps, I've prepared a comprehensive technical knowledge checklist.
+The goal is not to become an expert in everything. It's to understand each concept well enough to analyze a system, identify problems, assess technical impacts, and discuss solutions confidently with developers, architects, and DevOps teams.
+Technical Analyst: Complete Technical Knowledge Roadmap
+
+1. Software Architecture ⭐⭐⭐
+This is one of the most important areas for a Technical Analyst.
+#	Concept	What you should understand
+1	Monolithic Architecture	How an application works as one deployment
+2	2-Tier Architecture	Client-server architecture
+3	3-Tier Architecture	Presentation, application, and database tiers
+4	4-Tier Architecture	Additional separation of application responsibilities
+5	N-Tier Architecture	Multiple independently deployed tiers
+6	Layered Architecture	Controllers, Services, Repositories
+7	Clean Architecture	Separation of business logic and infrastructure
+8	Onion Architecture	Domain-centered application design
+9	Hexagonal Architecture	Ports and adapters
+10	Microservices Architecture	Independent services communicating with each other
+11	SOA	Service-Oriented Architecture
+12	Event-Driven Architecture	Communication through events
+13	Serverless Architecture	Running code without managing servers
+14	Multi-Tenant Architecture	Supporting multiple customers in one system
+15	Database-per-Tenant	Separate database for each customer
+16	API Gateway	Central entry point for APIs
+17	CQRS	Separating read and write operations
+18	Domain-Driven Design	Organizing software around business domains
+19	Distributed Systems	Applications running across multiple services or servers
+20	High Availability	Keeping applications available during failures
+Practical example:
+Suppose you have an Angular frontend, .NET API, and SQL Server database.
+You should understand:
+How requests travel between components.
+Where business logic executes.
+What happens when the API server fails.
+How multiple API instances can share a database.
+How the architecture changes when introducing microservices.
+
+2. .NET and Backend Development ⭐⭐⭐
+You don't necessarily need to write complex code every day, but you should understand how a .NET application works internally.
+#	Concept	What you should understand
+1	.NET Framework vs .NET	Differences between older and modern .NET
+2	ASP.NET Core	Building web applications and APIs
+3	Web API	How backend endpoints work
+4	MVC Architecture	Model, View, Controller
+5	Controllers	Handling HTTP requests
+6	Services	Implementing business logic
+7	Repository Pattern	Separating database access
+8	Dependency Injection	Managing object dependencies
+9	Middleware	Processing HTTP requests and responses
+10	Entity Framework Core	Object-relational mapping
+11	Dapper	Lightweight database access
+12	LINQ	Querying data using C#
+13	Async/Await	Asynchronous processing
+14	Task and Thread	Concurrency fundamentals
+15	Background Services	Running background operations
+16	Exception Handling	Managing application errors
+17	Configuration Management	appsettings.json and environment variables
+18	Logging	Recording application activity
+19	Caching	Improving application performance
+20	Memory Management	Garbage collection and memory usage
+Practical example
+When an Angular application calls a .NET API, you should understand:
+Angular → Controller → Service → Repository → SQL Server
+And be able to investigate which component is responsible if the API takes 15 seconds to return data.
+
+3. Frontend Development: Angular ⭐⭐
+#	Concept	What you should understand
+1	SPA	Single Page Application
+2	Angular Components	Building user interfaces
+3	Angular Services	Sharing logic and calling APIs
+4	Routing	Navigation between pages
+5	Dependency Injection	Injecting services
+6	Observables	Handling asynchronous data
+7	RxJS	Reactive programming
+8	HTTP Client	Calling backend APIs
+9	Interceptors	Modifying HTTP requests and responses
+10	Route Guards	Controlling navigation
+11	Reactive Forms	Form handling and validation
+12	State Management	Managing application state
+13	Lazy Loading	Loading features when required
+14	Change Detection	Updating the UI
+15	Browser Storage	Local storage, session storage, cookies
+Your focus: Understand how Angular communicates with .NET APIs, manages authentication, and displays data.
+
+4. Database and SQL Server ⭐⭐⭐
+Given your experience with SQL Server, this should be one of your strongest areas.
+#	Concept	What you should understand
+1	RDBMS	Relational database fundamentals
+2	Primary and Foreign Keys	Relationships between tables
+3	Normalization	Organizing database structures
+4	Denormalization	Optimizing data retrieval
+5	SQL Joins	Combining related data
+6	Stored Procedures	Executing database logic
+7	Views	Reusable database queries
+8	Indexes	Improving query performance
+9	Clustered vs Nonclustered Index	How SQL Server indexes work
+10	Query Execution Plans	Understanding query execution
+11	Transactions	Maintaining data consistency
+12	ACID Properties	Transaction guarantees
+13	Isolation Levels	Controlling concurrent transactions
+14	Deadlocks	Resolving transaction conflicts
+15	Blocking	Understanding query waiting
+16	Database Replication	Copying data between databases
+17	Backup and Restore	Database recovery
+18	Database Migration	Moving schema and data
+19	Database Partitioning	Dividing large tables
+20	Sharding	Distributing data across databases
+21	Connection Pooling	Reusing database connections
+22	Read Replicas	Separating read workloads
+23	SQL Server Editions	Express, Standard, Enterprise
+24	DACPAC and BACPAC	Database deployment and export
+25	SSDT	SQL Server Data Tools
+Practical example
+Suppose a recruitment report takes 45 seconds to load.
+You should know how to investigate:
+Is the API slow?
+Is the SQL query slow?
+Is an index missing?
+Is the database experiencing blocking?
+Is the API retrieving unnecessary records?
+Is pagination implemented?
+
+5. APIs and System Integration ⭐⭐⭐
+This is extremely important for Technical Analysts working with external systems such as FastTrack.
+#	Concept	What you should understand
+1	REST API	Resource-based communication
+2	SOAP API	XML-based service communication
+3	HTTP Methods	GET, POST, PUT, PATCH, DELETE
+4	HTTP Status Codes	200, 201, 400, 401, 403, 404, 500
+5	JSON and XML	Data exchange formats
+6	API Authentication	Securing API access
+7	API Authorization	Controlling permissions
+8	API Versioning	Managing API changes
+9	Rate Limiting	Restricting request volume
+10	Pagination	Retrieving data in smaller batches
+11	Webhooks	Event-based notifications
+12	Polling	Periodically checking for changes
+13	Retry Mechanisms	Handling temporary failures
+14	Timeout	Limiting request duration
+15	Circuit Breaker	Preventing repeated calls to failing services
+16	Idempotency	Preventing duplicate processing
+17	API Gateway	Managing API traffic
+18	Swagger/OpenAPI	Documenting API contracts
+19	Postman	Testing APIs
+20	Data Synchronization	Keeping systems consistent
+Practical example
+Your recruitment application retrieves jobs from FastTrack.
+You should understand:
+What happens when FastTrack is unavailable?
+How are failed requests retried?
+What happens if the same job is received twice?
+How do we prevent duplicate records?
+How do we detect missing updates?
+
+6. Cloud Computing: Azure and AWS ⭐⭐⭐
+#	Concept	What you should understand
+1	Cloud Computing	Hosting infrastructure and services
+2	IaaS	Infrastructure as a Service
+3	PaaS	Platform as a Service
+4	SaaS	Software as a Service
+5	Virtual Machines	Cloud-hosted servers
+6	Azure App Service	Hosting applications
+7	Azure Functions	Serverless execution
+8	Azure SQL Database	Managed SQL database
+9	Azure Storage	Storing files and objects
+10	Azure Key Vault	Managing secrets
+11	Azure Service Bus	Messaging infrastructure
+12	AWS EC2	Virtual servers
+13	AWS RDS	Managed relational databases
+14	AWS S3	Object storage
+15	AWS Lambda	Serverless functions
+16	Load Balancer	Distributing incoming requests
+17	Auto Scaling	Adjusting capacity
+18	Availability Zones	Infrastructure redundancy
+19	Disaster Recovery	Recovering from failures
+20	Cloud Cost Optimization	Managing infrastructure expenses
+Important: Understand the differences between hosting SQL Server on an AWS EC2 instance and using AWS RDS for SQL Server.
+This is especially relevant to your recent SQL Server upgrade investigations.
+
+7. DevOps and CI/CD ⭐⭐⭐
+#	Concept	What you should understand
+1	Git	Source control
+2	Branching Strategy	Organizing development
+3	Pull Requests	Reviewing code changes
+4	Merge Conflicts	Resolving conflicting changes
+5	Branch Policies	Protecting important branches
+6	CI	Continuous Integration
+7	CD	Continuous Delivery/Deployment
+8	Azure Pipelines	Automating build and release
+9	GitHub Actions	Workflow automation
+10	Build Artifacts	Packaged application outputs
+11	Environment Variables	Environment-specific configuration
+12	Deployment Slots	Reducing deployment interruption
+13	Rollback	Reverting failed releases
+14	Blue-Green Deployment	Switching between environments
+15	Canary Deployment	Gradually releasing changes
+16	Infrastructure as Code	Managing infrastructure through code
+17	Terraform	Infrastructure provisioning
+18	Docker	Containerizing applications
+19	Kubernetes	Container orchestration
+20	AKS	Azure Kubernetes Service
+Practical example
+A developer merges code into the development branch.
+You should understand:
+Code Commit → Build → Automated Tests → Artifact → Deployment → Verification
+Also understand what happens when a build fails or a production deployment needs to be rolled back.
+
+8. Security and Authentication ⭐⭐⭐
+#	Concept	What you should understand
+1	Authentication	Verifying identity
+2	Authorization	Checking permissions
+3	JWT	Token-based authentication
+4	OAuth 2.0	Delegated authorization
+5	OpenID Connect	Identity authentication
+6	SSO	Single Sign-On
+7	RBAC	Role-Based Access Control
+8	MFA	Multi-Factor Authentication
+9	HTTPS/TLS	Securing network communication
+10	Encryption at Rest	Protecting stored data
+11	Encryption in Transit	Protecting transferred data
+12	SQL Injection	Database security vulnerability
+13	XSS	Cross-Site Scripting
+14	CSRF	Cross-Site Request Forgery
+15	CORS	Cross-Origin Resource Sharing
+16	Secrets Management	Protecting credentials
+17	OWASP Top 10	Common web application security risks
+18	Least Privilege	Granting minimum required access
+19	Tenant Isolation	Preventing cross-tenant data access
+20	Audit Logging	Tracking sensitive operations
+
+9. Messaging and Asynchronous Processing ⭐⭐⭐
+#	Concept	What you should understand
+1	Synchronous Communication	Waiting for a response
+2	Asynchronous Communication	Processing without blocking
+3	Message Queues	Storing messages for processing
+4	Azure Service Bus	Enterprise messaging
+5	RabbitMQ	Message broker
+6	Apache Kafka	Event streaming
+7	AWS SQS	Managed message queues
+8	Publisher/Subscriber	Event distribution
+9	Eventual Consistency	Data becoming consistent over time
+10	Dead-Letter Queue	Storing failed messages
+11	Message Ordering	Processing messages in sequence
+12	Duplicate Messages	Handling repeated delivery
+13	Retry Policies	Reprocessing failed operations
+14	Scheduled Jobs	Time-based processing
+15	Background Workers	Processing tasks outside requests
+Practical example
+When a candidate is created:
+The .NET API saves the candidate.
+An event is published to Azure Service Bus.
+A background worker processes the event.
+The worker sends a notification.
+You should understand why this approach may be preferable to sending notifications directly during the API request.
+
+10. Performance and Scalability ⭐⭐⭐
+#	Concept	What you should understand
+1	Latency	Time taken to complete a request
+2	Throughput	Requests processed per second
+3	Bottlenecks	Components limiting performance
+4	Horizontal Scaling	Adding more servers
+5	Vertical Scaling	Increasing server resources
+6	Load Balancing	Distributing requests
+7	Caching	Avoiding repeated processing
+8	Redis	Distributed caching
+9	CDN	Content Delivery Network
+10	Database Optimization	Improving database performance
+11	Connection Pooling	Reusing connections
+12	Memory Leaks	Unreleased memory
+13	CPU Utilization	Processor usage
+14	Load Testing	Testing expected traffic
+15	Stress Testing	Testing beyond expected capacity
+16	Application Monitoring	Tracking system health
+17	Distributed Tracing	Following requests across services
+18	Application Insights	Azure application monitoring
+19	Prometheus	Metrics collection
+20	Grafana	Monitoring dashboards
+
+11. Software Design Patterns ⭐⭐
+#	Concept	What you should understand
+1	SOLID Principles	Writing maintainable software
+2	Repository Pattern	Separating data access
+3	Unit of Work	Coordinating database operations
+4	Factory Pattern	Creating objects
+5	Singleton Pattern	Managing a single shared instance
+6	Strategy Pattern	Switching between algorithms
+7	Observer Pattern	Event notifications
+8	Mediator Pattern	Reducing component dependencies
+9	Dependency Injection	Managing dependencies
+10	CQRS Pattern	Separating reads and writes
+11	Circuit Breaker	Handling service failures
+12	Retry Pattern	Recovering from temporary errors
+13	Saga Pattern	Managing distributed transactions
+14	Outbox Pattern	Reliable event publishing
+15	Adapter Pattern	Integrating incompatible interfaces
+12. Testing and Quality Assurance ⭐⭐
+#	Concept	What you should understand
+1	Unit Testing	Testing individual components
+2	Integration Testing	Testing component interactions
+3	End-to-End Testing	Testing complete workflows
+4	Regression Testing	Checking existing functionality
+5	Smoke Testing	Basic deployment verification
+6	Performance Testing	Measuring application performance
+7	Load Testing	Testing concurrent traffic
+8	Security Testing	Identifying vulnerabilities
+9	API Testing	Validating API behavior
+10	Database Testing	Validating database operations
+11	Test Automation	Automating repeated tests
+12	Mocking	Replacing dependencies during tests
+13	Contract Testing	Validating integration agreements
+14	UAT	User Acceptance Testing
+15	Test Coverage	Measuring tested code
+
+13. Networking Fundamentals ⭐⭐
+Many application issues are actually networking or infrastructure issues.
+#	Concept	What you should understand
+1	IP Address	Identifying network devices
+2	DNS	Resolving domain names
+3	TCP/IP	Network communication
+4	HTTP vs HTTPS	Web communication
+5	Ports	Communication endpoints
+6	Firewall	Controlling network access
+7	VPN	Secure private connectivity
+8	Proxy Server	Intermediary for network requests
+9	Reverse Proxy	Routing requests to backend servers
+10	Load Balancer	Distributing traffic
+11	SSL/TLS Certificates	Securing connections
+12	VNet/VPC	Cloud network isolation
+13	Subnets	Dividing networks
+14	Private Endpoints	Private access to cloud services
+15	Network Latency	Communication delay
+
+14. System Design and Technical Analysis ⭐⭐⭐
+This is where your role becomes different from that of a developer.
+#	Concept	What you should understand
+1	Requirement Analysis	Understanding business requirements
+2	Functional Requirements	What the system must do
+3	Non-Functional Requirements	Performance, security, availability
+4	Technical Feasibility	Whether a solution is technically possible
+5	Impact Analysis	Identifying affected components
+6	Root Cause Analysis	Finding the actual cause of a problem
+7	Gap Analysis	Comparing current and desired states
+8	Dependency Analysis	Understanding system dependencies
+9	Data Flow Diagrams	Showing how data moves
+10	Sequence Diagrams	Showing component interactions
+11	Architecture Diagrams	Representing system structure
+12	ER Diagrams	Representing database relationships
+13	API Contracts	Defining system communication
+14	Proof of Concept	Validating a technical approach
+15	Technical Estimation	Estimating implementation effort
+16	Risk Assessment	Identifying technical risks
+17	Migration Planning	Planning system transitions
+18	Backward Compatibility	Maintaining existing integrations
+19	Technical Documentation	Recording designs and decisions
+20	Architecture Decision Records	Documenting technical decisions
+Practical example
+Suppose FastTrack changes its database version.
+As a Technical Analyst, you should investigate:
+Which application components connect to FastTrack?
+Which SQL Server drivers are being used?
+Are the drivers compatible with the target database version?
+Will encryption or authentication requirements change?
+Which reports and integrations are affected?
+What testing is required?
+What are the available migration options?
+What are the risks, costs, and rollback options?
+This is exactly the type of analysis that makes a Technical Analyst valuable.
+
+15. Modern Technology and AI ⭐⭐
+These concepts are increasingly relevant to technical analysis and application development.
+#	Concept	What you should understand
+1	Generative AI	AI-generated content and code
+2	LLM	Large Language Models
+3	AI Agents	Systems that perform tasks using tools
+4	RAG	Retrieval-Augmented Generation
+5	Vector Databases	Similarity-based information retrieval
+6	Embeddings	Numerical representations of information
+7	Prompt Engineering	Giving effective instructions to AI
+8	AI Tool Calling	Connecting AI with application functionality
+9	MCP	Model Context Protocol
+10	Agentic Workflows	Coordinating multi-step AI processes
+11	AI Governance	Managing AI security and risks
+12	AI-Assisted Development	Using AI during software development
+These concepts are particularly relevant to your Software Factory proof of concept.
+
+16. Additional Concepts Worth Knowing
+Beyond the major categories, you should also understand:
+Operating Systems
+Windows Server
+Linux fundamentals
+Processes and services
+Environment variables
+File permissions
+Scheduled tasks
+CPU, RAM, and disk utilization
+Data Engineering
+ETL and ELT
+Data pipelines
+Data warehouses
+OLTP vs OLAP
+Change Data Capture (CDC)
+Data validation and reconciliation
+Data retention and archiving
+Reliability and Operations
+SLA, SLO, and SLI
+RTO and RPO
+Health checks
+Incident management
+Monitoring and alerting
+Capacity planning
+Disaster recovery testing
+Software Engineering Practices
+Agile and Scrum
+SDLC
+Code reviews
+Technical debt
+Refactoring
+Version management
+Release management
+Feature flags
+
+17. What Should You Learn First?
+Since you already have 7 years of experience, I would not recommend learning all these topics in random order.
+Here is the priority I recommend for your current role.
+Priority	Area	Importance
+1	Software Architecture	Critical
+2	.NET Application Internals	Critical
+3	SQL Server and Database Architecture	Critical
+4	APIs and Integrations	Critical
+5	System Design and Impact Analysis	Critical
+6	Cloud Computing (Azure/AWS)	High
+7	DevOps and CI/CD	High
+8	Security and Authentication	High
+9	Performance and Scalability	High
+10	Messaging and Event-Driven Systems	High
+11	Networking Fundamentals	High
+12	Angular Architecture	Medium
+13	Design Patterns	Medium
+14	Testing Strategies	Medium
+15	AI and Agentic Systems	Medium
+
+18. Suggested 12-Week Learning Plan
+Assuming approximately 5 hours per week, this is a practical foundation-building plan, not a promise of mastery.
+Week	Focus
+1	3-tier, 4-tier, layered, and Clean Architecture
+2	Monolith, microservices, and distributed systems
+3	.NET request lifecycle, middleware, and dependency injection
+4	SQL Server internals, indexing, and query performance
+5	REST APIs, authentication, and integrations
+6	Azure/AWS infrastructure and networking
+7	CI/CD, Docker, and deployment strategies
+8	Messaging, queues, and background processing
+9	Security, OAuth, JWT, and tenant isolation
+10	Performance, caching, monitoring, and reliability
+11	System design, impact analysis, and technical estimation
+12	End-to-end architecture case study and technical review
+How to measure your understanding
+For each concept, aim to answer five questions:
+What is it?
+Why is it needed?
+How does it work technically?
+Where would I use it in a .NET + Angular application?
+What problems or risks should I investigate?
+For example, understanding a message queue means knowing not only what Azure Service Bus does, but also how to investigate duplicate messages, failed processing, retries, and data consistency.
+My Final Recommendation
+
+Milin, based on the technical investigations you've been handling, your biggest opportunity is to strengthen architecture-level understanding and system design, while continuing to deepen your knowledge of SQL Server, APIs, and cloud infrastructure.
+You already work on problems that involve multiple components. The next step is to become confident in explaining how the complete system works, where it can fail, and how to evaluate alternative solutions.
+I recommend starting with Software Architecture, covering these concepts in order:
+2-tier, 3-tier, and 4-tier architecture
+Layered Architecture vs Clean Architecture
+Monolithic vs Microservices Architecture
+Multi-Tenant Architecture
+Distributed Systems
+Event-Driven Architecture
+High Availability and Scalability
+For each topic, use one consistent example: an Angular + ASP.NET Core + SQL Server recruitment application. That will make the concepts easier to connect and apply in your actual work.
